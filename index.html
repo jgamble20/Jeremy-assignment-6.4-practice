@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6.4 assignment practice</title>
+    <style>
+    body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #24272b;
+        }
+    .container {
+            background: rgb(230, 157, 255);
+            padding: 2rem;
+            border-radius: 50px;
+            text-align: center;
+            width: 350px;
+        }
+    button {
+            margin-top: 0.75rem;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #381c38;
+            color: white;
+            font-weight: bold;
+            width: 100%;
+        }
+    input {
+            margin-top: 0.75rem;
+            padding: 0.5rem;
+            width: 100%;
+            border-radius: 5px;
+            border: 1px solid #201313;
+        }
+    ul {
+            text-align: left;
+            margin-top: 3rem;
+            padding-left: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Write down the following to each button</h2>
+        
+        <input type="text" id="nameInput" placeholder="Enter your name" />
+        <button id="createUserBtn">Create User (Object ex.)</button>
+        <button id="addHobbyBtn">Add Hobby (Array push ex.)</button>
+        <button id="showHobbiesBtn">Show Hobbies (Array map ex.)</button>
+        <p id="output"></p>
+        <ul id="hobbyList"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
